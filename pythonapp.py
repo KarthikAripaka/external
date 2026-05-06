@@ -1,1 +1,1 @@
-print("Hello from Docker Python Application")
+print("Hello world")
